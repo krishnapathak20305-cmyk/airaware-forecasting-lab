@@ -1,6 +1,6 @@
 # AirAware Lab: One-Hour Air Quality Forecasting
 
-**Live results dashboard:** [Explore the saved test results](https://krishnapathak20305-cmyk.github.io/airaware-forecasting-lab/). This public page displays the project's historical evaluation; it does not run new forecasts or provide current local air-quality readings. To rerun the model and use the Streamlit dashboard, follow the local setup steps below.
+**Live Jaipur dashboard:** [See the latest area-level estimate](https://krishnapathak20305-cmyk.github.io/airaware-forecasting-lab/). It fetches modelled PM2.5, PM10, and European AQI from the CAMS global forecast through Open-Meteo. The page is set to Jaipur and lets visitors search by city. These are broad-grid model estimates, not CPCB station observations or India's National AQI. The historical ML experiment below is a separate study using 2004–05 records from Italy; it does not forecast Jaipur.
 
 A reproducible machine-learning research project that forecasts the next hour's carbon monoxide (CO) concentration from historical air-quality sensor readings.
 
@@ -74,6 +74,10 @@ This is a learning and research project, not a current air-quality service. The 
 - research/RESUME_NOTES.md — accurate résumé wording guidance.
 - artifacts/ — generated outputs after running the experiment.
 
-## Data citation
+## Live forecast data source
+
+The Jaipur page requests city coordinates and air-quality estimates from the public Open-Meteo Geocoding and Air Quality APIs. The global CAMS forecast grid is approximately 45 km and updates about twice daily. The page requests no GPS or street address. Open-Meteo and Copernicus Atmosphere Monitoring Service (CAMS) attribution is shown on the site. Open-Meteo's free API is limited to non-commercial use and requires attribution; review its [terms](https://open-meteo.com/en/terms) before changing how this project is used.
+
+## Historical data citation
 
 Vito, S. (2008). Air Quality [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C59K5F
