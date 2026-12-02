@@ -1,5 +1,7 @@
 # AirAware Lab: One-Hour Air Quality Forecasting
 
+**Live results dashboard:** [Explore the saved test results](https://krishnapathak20305-cmyk.github.io/airaware-forecasting-lab/). This public page displays the project's historical evaluation; it does not run new forecasts or provide current local air-quality readings. To rerun the model and use the Streamlit dashboard, follow the local setup steps below.
+
 A reproducible machine-learning research project that forecasts the next hour's carbon monoxide (CO) concentration from historical air-quality sensor readings.
 
 The project uses the UCI Air Quality dataset: hourly sensor and reference-analyzer observations collected in an Italian city from March 2004 to February 2005. UCI reports 9,358 usable instances and 15 features. The data contains missing values marked as -200. Source and attribution: https://archive.ics.uci.edu/dataset/360/air+quality and https://doi.org/10.24432/C59K5F. Dataset license: CC BY 4.0; credit Saverio Vito and the UCI Machine Learning Repository.
